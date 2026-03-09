@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>E-Commerce Web Project</title>
+   <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #0f172a;
+    color: white;
+    animation: slideDown 1s ease;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    position: relative;
+}
+
+.menu a::after {
+    content: "";
+    height: 2px;
+    width: 0;
+    background: #38bdf8;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: linear-gradient(to right, #38bdf8, #0ea5e9);
+    color: white;
+    animation: fadeIn 1.5s ease;
+}
+
+/* PRODUCTS */
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    background: #f8fafc;
+}
+
+.product-card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    animation: zoomIn 1s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-card img {
+    width: 100%;
+}
+
+.product-card button {
+    margin-top: 10px;
+    padding: 8px;
+    background: #0ea5e9;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* FORM & TABLE */
+.data-section {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+}
+
+.box {
+    background: white;
+    padding: 25px;
+    width: 45%;
+    border-radius: 12px;
+    animation: slideUp 1s ease;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+}
+
+form button {
+    padding: 10px;
+    width: 100%;
+    background: #0f172a;
+    color: white;
+    border: none;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th {
+    background: #0f172a;
+    color: white;
+}
+
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+/* FOOTER */
+.footer {
+    background: #0f172a;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    animation: fadeIn 2s ease;
+}
+
+.footer-form {
+    max-width: 400px;
+    margin: auto;
+}
+
+.footer-form input,
+.footer-form textarea {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+}
+
+/* ANIMATIONS */
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(40px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="logo">ShopNow</div>
+    <nav class="menu">
+        <a href="index.html">Home</a>
+           
+        <a href="product.html">Products</a>
+        <a href="contact.html">Contact</a>
+       
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Welcome to ShopNow</h1>
+    <p>Best products at best prices</p>
+</section>
+
+
+
+<!-- PRODUCTS -->
+<section class="products">
+    <div class="product-card">
+        <img src="Screenshot_2026-03-03-19-55-19-938-edit_com.android.chrome.jpg">
+        <h3>Mobile</h3>
+        <p>₹12,000</p>
+        <a href="product.html"><button>Add to Cart</button></a>
+    </div>
+
+    <div class="product-card">
+        <img src="Screenshot_2026-03-05-17-15-06-407-edit_com.android.chrome.jpg">
+        <h3>Laptop</h3>
+        <p>₹45,000</p>
+    <a href="product.html"><button>Add to Cart</button></a>
+    </div>
+
+    <div class="product-card">
+        <img src="Screenshot_2026-03-03-19-57-05-981-edit_com.android.chrome.jpg">
+        <h3>Headphones</h3>
+        <p>₹1,500</p>
+      <a href="product.html"><button>Add to Cart</button></a>
+    </div>
+</section>
+
+<!-- FORM & TABLE CONTAINER -->
+<section class="data-section">
+
+    <!-- FORM -->
+   
+    <!-- TABLE -->
+    <div class="box table-box">
+        <h2>Order List</h2>
+        <table>
+            <tr>
+                <th>Order ID</th>
+                <th>Product</th>
+                <th>Price</th>
+            </tr>
+            <tr>
+                <td>101</td>
+                <td>Mobile</td>
+                <td>₹12,000</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Laptop</td>
+                <td>₹45,000</td>
+            </tr>
+        </table>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <h2>Contact Us</h2>
+  <center>
+        <form action="logdb.php" method="POST">
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Message"></textarea>
+        <button>Send</button>
+    </form>
+  </center>
+    <p>© 2026 ShopNow. All rights reserved.</p>
+</footer>
+
+</body>
+<
